@@ -1,0 +1,12 @@
+{
+    "亚海悬城 (Ascent)": [
+        {
+            "name": "B包点防守 - 探B大侦察箭",
+            "skill_type": "侦察箭 (Recon Bolt)",
+            "charge": "2蓄力 (2 Bars)",
+            "bounce": "1弹跳 (1 Bounce)",
+            "description": "站在B包点靠墙箱子上方，紧贴角落。瞄准B大窗户左上角的云层与建筑交界处，使用两段蓄力和一次弹跳。该箭矢会落在B大门外墙上，扫描整个B大通道。",
+            "media_url": "https://images.contentstack.io/v3/assets/bltb6530b271fddd0b1/bltc825c6589eda7717/5eb7cdc6ee88132a6f6cf725/V_AGENTS_5873x3286_Sova_CoreSkills_Recon.jpg"
+        }
+    ]
+}
